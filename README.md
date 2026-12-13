@@ -1,6 +1,7 @@
 Tunnel Generator is a developer-friendly Unity tool designed to streamline the creation of 3D tunnels, passages, and underground pathways. It simplifies procedural and semi-procedural level building by providing intuitive controls that eliminate repetitive manual modeling and speed up iteration inside the Unity Editor.
 
 Key Features
+
 Rapid Tunnel Generation: Automatically generate and extend tunnel segments with adjustable parameters.
 
 Developer-First Workflow: Clean, intuitive Inspector and Editor controls built to reduce setup friction and speed up level design.
